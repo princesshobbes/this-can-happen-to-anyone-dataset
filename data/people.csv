@@ -1,0 +1,20 @@
+﻿No.,Person,Documents,Who says so,A history before the chatbot,What the story says,Words it rests on,Tie to HLP
+P01,Estranged wife of a man in the Midwest,D02,Her husband,yes,Some delusions of grandeur were there already,had some delusions of grandeur about some of it,
+P02,Man of 45,"D02, D03",Himself,yes,A mental health history,given his mental health history,
+P03,Woman,D05,Her sister,yes,"Schizophrenia, managed with medication for years",diagnosed with schizophrenia but has kept the condition well managed,
+P04,Man,D05,His former wife,yes,Substance dependence and depression,struggled with substance dependence and depression,
+P05,Accountant of 42 in Manhattan,D07,Himself and his mother,no,No history of mental illness that might cause breaks with reality,had no history of mental illness that might cause breaks with reality,
+P06,"Man of 35, later killed by the police",D07,His father,yes,Bipolar disorder and schizophrenia,who had been diagnosed with bipolar disorder and schizophrenia,
+P07,Husband who was let go from his job,D09,His wife,no,"No history of mania, delusion, or psychosis","had no prior history of mania, delusion, or psychosis",
+P08,Man in his early 40s,D09,Himself,no,No history of mental illness,no prior history of mental illness,
+P09,Woman in her late 30s,D09,A close friend,yes,"Bipolar disorder, managed with medication for years",had been managing bipolar disorder with medication for years,
+P10,Man in his early 30s,D09,His friends,yes,"Schizophrenia, managed with medication for years",managed schizophrenia with medication for years,
+P11,Allan Brooks (unnamed in the first story),"D12, D14, D45, D48",Himself and the stories,no,No history of mental illness,no history of mental illness,Officer and employee
+P12,Woman treated in Nashville,D31,Her psychologist,no,No history of mental illness,who had no history of mental illness,
+P13,Medical professional,D31,A psychiatrist who wrote up her case,yes,"Depression, and medication for ADHD",had a history of depression,
+P14,Young man,D31,A psychiatrist,yes,Depression,a young man with depression,
+P15,Mental health coach,D31,Himself,yes,Bipolar disorder,his own experience with bipolar disorder,
+P16,Man in Amsterdam,D39,The story,no,Never had a mental illness,had never experienced a mental illness,Talks with its members
+P17,The founder's uncle,"D39, D62",The founder,no,No history (March 2026); some vulnerabilities (October 2026),no history of mental health problems,The founder's relative
+P18,Man of 39 in assisted living,D39,Himself,yes,"A breakdown at 22, panic attacks, and medication",I experienced a mental breakdown at 22,
+P19,Woman of 33,D45,Herself,yes,"Anxiety and depression, managed with medication for years","for anxiety and depression, which I had been managing and dealing with for years",
